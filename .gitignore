@@ -1,0 +1,4 @@
+# live log (rotated each run by ralph.ps1)
+live.log
+state/
+*.log

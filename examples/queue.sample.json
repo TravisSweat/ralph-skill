@@ -1,0 +1,8 @@
+{
+  "_comment": "Sample queue file. The shape is: { pending: [<any-shape-item>] }. Items are processed in order; the prompt is responsible for removing each from pending[] after handling.",
+  "pending": [
+    "C:\\path\\to\\first-item.yml",
+    "C:\\path\\to\\second-item.yml",
+    "C:\\path\\to\\third-item.yml"
+  ]
+}
